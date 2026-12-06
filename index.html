@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Agricultural Waste Rover</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f8f2;
+  color: #26352b;
+  line-height: 1.7;
+}
+
+header {
+  background: #123d2b;
+  color: white;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h2 { color: #a8e6b0; }
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+.hero {
+  background: linear-gradient(120deg,#123d2b,#327c4d);
+  color: white;
+  padding: 95px 8%;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 750px;
+  margin: auto;
+  color: #e0f4e4;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: #a8e6b0;
+  color: #123d2b;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+section {
+  padding: 65px 8%;
+}
+
+h2.section-title {
+  text-align: center;
+  color: #17603a;
+  margin-bottom: 30px;
+  font-size: 30px;
+}
+
+.about {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #00000010;
+}
+
+.card h3 {
+  color: #17603a;
+  margin-bottom: 10px;
+}
+
+.workflow {
+  max-width: 750px;
+  margin: auto;
+}
+
+.workflow li {
+  background: white;
+  margin: 12px 0;
+  padding: 15px;
+  border-left: 5px solid #32834d;
+  border-radius: 5px;
+}
+
+.status {
+  background: #e3f3e5;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+footer {
+  background: #123d2b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>🌱 AgriRover</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#working">Working</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Smart Agricultural Waste<br>Detection & Collection Rover</h1>
+  <p>
+    Exploring an intelligent robotic solution for detecting
+    and collecting agricultural waste to support sustainable farming.
+  </p>
+  <a href="#about" class="btn">Explore Project</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title">About Our Project</h2>
+  <div class="about">
+    <p>
+      Smart Agricultural Waste Detection & Collection Rover
+      is a proposed agricultural robotics project designed
+      to identify and collect dry leaves and crop residues
+      from agricultural fields.
+    </p>
+    <p>
+      The project aims to explore automation in agricultural
+      waste management and reduce manual effort.
+    </p>
+  </div>
+</section>
+
+<section id="features">
+  <h2 class="section-title">Project Objectives</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>🌿 Waste Detection</h3>
+      <p>Explore sensor and camera-based identification of agricultural waste.</p>
+    </div>
+    <div class="card">
+      <h3>🤖 Smart Rover</h3>
+      <p>Develop a mobile robotic platform for agricultural fields.</p>
+    </div>
+    <div class="card">
+      <h3>♻️ Waste Collection</h3>
+      <p>Design a mechanism to collect dry leaves and crop residues.</p>
+    </div>
+    <div class="card">
+      <h3>⚖️ Waste Monitoring</h3>
+      <p>Explore load-cell-based measurement of collected waste.</p>
+    </div>
+  </div>
+</section>
+
+<section id="working">
+  <h2 class="section-title">Proposed Working Principle</h2>
+  <div class="workflow">
+    <ol>
+      <li>Detection – Identify agricultural waste using a proposed detection system.</li>
+      <li>Navigation – Move the rover through the agricultural area.</li>
+      <li>Collection – Use a proposed mechanical collection mechanism.</li>
+      <li>Measurement – Measure collected waste using a load cell.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Technology Stack</h2>
+  <div class="cards">
+    <div class="card">Arduino / ESP32</div>
+    <div class="card">Camera Module</div>
+    <div class="card">Sensors</div>
+    <div class="card">Servo Motor</div>
+    <div class="card">Load Cell & HX711</div>
+    <div class="card">Motor Driver</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Development Status</h2>
+  <div class="status">
+    <h3>Concept & Planning Stage</h3>
+    <p>
+      The project is currently in its concept and planning stage.
+      Hardware development, software implementation and testing
+      are planned as future activities.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Project Developer</h2>
+  <div class="about">
+    <h3>Siva Prakash</h3>
+    <p>Electrical and Electronics Engineering (EEE)</p>
+    <p>Project: Smart Agricultural Waste Detection & Collection Rover</p>
+    <a class="btn" href="https://github.com/sivaprakashcreate/smart-agricultural-waste-rover">
+      View GitHub Repository
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Smart Agricultural Waste Detection & Collection Rover</p>
+  <p>Designed for Sustainable Agriculture 🌱</p>
+</footer>
+
+</body>
+</html>
